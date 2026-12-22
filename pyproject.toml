@@ -18,4 +18,4 @@ test = ["pytest", "sympy"]
 completeness = ["numba>=0.58"]
 
 [tool.setuptools]
-packages = ["kisscrit", "kisscrit.completeness", "kisscrit.core"]
+packages = ["kisscrit", "kisscrit.completeness", "kisscrit.core", "kisscrit.deep"]
