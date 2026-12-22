@@ -33,6 +33,7 @@ with σ > 0 and every non-contact cosine strictly below c. The system has N·d +
 | `exact` | arbitrary-precision Newton on the KKT system (`refine_kkt`); LLL minimal polynomials with a height test (`minpoly`); conversion from c to r |
 | `certify` | interval verification (Krawczyk) of a nondegenerate critical configuration on S²: existence and uniqueness in a box, exact contact graph, positive stress, co-index via the bordered Hessian |
 | `hull` | (d = 3) enumeration of the triangulations of S² on n vertices by flips; θ*(T), the largest minimum angle of an inscribed convex realization of T (local optimization, so a lower bound) |
+| `deep` | planning, timing, running (core budget, resumable, seeded) and exporting large census runs: `docs/deep-runs.md` |
 | `packing` | the same toolkit for equal balls in containers (unit square/cube, flat tori, disk/ball): ascent, square KKT systems with gauge, co-index, Morse–Bott family and rattler-stratum counting, Euler checks, high-precision refinement |
 
 ## Quick start
